@@ -10,3 +10,5 @@ Script en Python que copia los archivos de configuración de los equipos de red 
 ## Tecnologías
 - Python 3
 - Módulos: os, shutil, datetime
+
+<img width="1261" height="1008" alt="image" src="https://github.com/user-attachments/assets/70c45b67-6fb9-4ba8-9853-ef6606e6d264" />
